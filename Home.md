@@ -1,4 +1,4 @@
-TE Music-Module is unfortunatly not metioned in any TE article but it does exist. It follows the Music Synthesiser from COMPUMUSE 1983
+TE Music-Module is unfortunately not mentioned in any TE article but it does exist. It follows the Music Synthesiser from COMPUMUSE 1983
 
 ## side by side
 ![](https://github.com/SteveJustin1963/tec-Music-Module/blob/master/pics/sbs-comp1.png)
@@ -14,7 +14,7 @@ TE Music-Module is unfortunatly not metioned in any TE article but it does exist
 ![](https://github.com/SteveJustin1963/tec-Music-Module/blob/master/pics/60723986_2355547531390157_8583667062189064192_n.jpg)
 
 ## MIDI (Musical Instrument Digital Interface) 
-MIDI (Musical Instrument Digital Interface) is a protocol that allows electronic musical instruments and computers to communicate with one another. It enables the exchange of musical information such as note data, timing information, and control messages between devices. MIDI data is transmitted through a MIDI cable, and can be used to control a wide range of devices including synthesizers, drum machines and samplers. It is a digital language that allows different musical instruments, computers, and hardware to communicate with each other, making gear from different manufacturers compatible with one another. MIDI is used in every step of music production from recording to mixing, and is considered as a powerful tool in music production.
+is a protocol that allows electronic musical instruments and computers to communicate with one another. It enables the exchange of musical information such as note data, timing information, and control messages between devices. MIDI data is transmitted through a MIDI cable, and can be used to control a wide range of devices including synthesizers, drum machines and samplers. It is a digital language that allows different musical instruments, computers, and hardware to communicate with each other, making gear from different manufacturers compatible with one another. MIDI is used in every step of music production from recording to mixing, and is considered as a powerful tool in music production.
 
 A MIDI controller, such as a keyboard, sends MIDI messages to a computer or other compatible device.
 These messages contain information such as the notes being played, their duration, and velocity (how hard the keys are being pressed).
@@ -23,7 +23,7 @@ The virtual instrument or sound module uses the MIDI data to generate the corres
 The resulting audio is then sent to an audio output device, such as speakers or headphones, for the user to hear.
 The MIDI data can also be recorded and edited within a digital audio workstation (DAW) software, allowing for further manipulation and production of the music.
 
-## MIDI is a language used to transmit real-time information for the playback of music.
+MIDI is a language used to transmit real-time information for the playback of music.
 MIDI messages are sent as a time sequence of one or more bytes (8 bits).
 The first byte is a STATUS byte, often followed by DATA bytes with additional parameters.
 A STATUS byte has bit 7 set to 1 and a DATA byte has bit 7 set to 0.
