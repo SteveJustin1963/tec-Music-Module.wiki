@@ -117,6 +117,58 @@ To reset notes, there are 4 ways: using MIDI controller 123, MIDI Reset message,
 The seven trimmers (all connected to a 555 oscillating circuit) are tuned to play the seven musical notes (Major Scale). The two quad analog/bilateral switch 4016 select the appropriate resistor, according to a seven bits word. The last bit is used to activate or mute the sound. The amplifier is just a simple general purpose low-power amplifying transistor (2N2222A)."
 
 
+### Categories and Features:
+1. **Musical Patterns and Sequences:**
+   - More complex musical sequences
+   - Pattern types
+   - More complex patterns
+   - Pattern combinations
+   - Pattern chaining
+   - Additional rhythm patterns
+   - Rhythm pattern generators
+
+2. **Articulation and Modulation:**
+   - More articulation types
+   - More modulation shapes
+   - Synchronized modulations
+   - Modulation functions
+   - Pattern modulation features
+
+3. **Chords and Progressions:**
+   - More chord voicings
+   - Additional progressions
+   - More chord progressions
+
+4. **Timing and Accuracy:**
+   - Improve timing accuracy
+   - Timing variations
+
+5. **Envelope and Dynamics:**
+   - Complex envelope patterns
+   - Dynamic velocity patterns
+
+6. **Randomization and Style Variations:**
+   - Randomization features
+   - Style variations
+   - Pattern randomization
+
+7. **Synchronization and MIDI Features:**
+   - Add more sync features
+   - MIDI clock sync
+
+8. **Algorithmic and Advanced Tools:**
+   - Algorithmic composition tools
+   - Arpeggiator functions
+
+9. **Control Features:**
+   - Note length control
+   - System exclusive messages
+
+By grouping similar features, we see that the focus is on enhancing musical sequencing, improving timing, offering richer chord and progression options, and providing advanced tools for greater flexibility and customization.
+
+
+
+
 ## Ref
 - https://github.com/SteveJustin1963/tec-Music-Module/blob/master/docs/EA%201983-08%20August.pdf
 - https://github.com/crsjones/TEC-1/tree/main/TEC-MusicModule
